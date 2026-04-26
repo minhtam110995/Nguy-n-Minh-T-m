@@ -1,0 +1,6 @@
+{
+  "name": "AI Grader Pro",
+  "description": "Ứng dụng chấm điểm trắc nghiệm thông minh sử dụng AI để quét và chấm bài thi tự động.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["Image Recognition", "Automated Grading"]
+}
